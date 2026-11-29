@@ -376,3 +376,5 @@ section{position:relative}
   .shop-card-title{font-size:16px}
   .shop-card-amt{font-size:20px}
 }
+
+.shop-secure{margin-top:8px;font-size:14px;color:var(--grey)}
