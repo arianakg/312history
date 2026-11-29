@@ -2,9 +2,7 @@
  *
  * Ready-made and DIY Kit use one Stripe Payment Link at $34.99
  * (STRIPE_LINK_MAIN). The Line-art tee uses a separate Payment Link
- * at $24.99 (STRIPE_LINK_LINEART). Paste the live Line-art URL when
- * it is ready; until then the Buy button stays on "Coming soon" for
- * that version only.
+ * at $24.99 (STRIPE_LINK_LINEART).
  *
  * Version, size, and delivery are confirmed again as required fields
  * on the Stripe checkout page. This page also sends a
@@ -15,7 +13,7 @@
  * Do not put your Stripe secret key on this site. Payment Links are public URLs.
  */
 const STRIPE_LINK_MAIN = "https://buy.stripe.com/6oU4gA74B0mFdgP34q18c00";
-const STRIPE_LINK_LINEART = "PLACEHOLDER_LINEART_LINK";
+const STRIPE_LINK_LINEART = "https://buy.stripe.com/5kQ6oIbkRd9r1y7fRc18c01";
 
 const PRICES = {
   ready: "34.99",
